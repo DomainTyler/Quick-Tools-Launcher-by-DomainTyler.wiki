@@ -4,6 +4,32 @@
 
 Whether you're using the original `.bat` script or the compiled `.exe` version, this tool is designed to simplify your workflow and speed up troubleshooting tasks.
 
+![Preview](https://raw.githubusercontent.com/DomainTyler/Quick-Tools-Launcher-by-DomainTyler/main/preview%20image.png)
+---
+
+## 💡 Usage
+
+Quick Tools Launcher requires **PowerShell**. Some tools require **Administrator privileges**.
+
+### Run from PowerShell (Recommended)
+
+## V1 EXE
+```powershell
+iex (irm 'https://raw.githubusercontent.com/DomainTyler/Quick-Tools-Launcher-by-DomainTyler/main/launch%20v1.ps1')
+```
+## V2 EXE (Recommended)
+```powershell
+iwr -useb "https://raw.githubusercontent.com/DomainTyler/Quick-Tools-Launcher-by-DomainTyler/main/launch%20v2.ps1" | iex
+```
+
+> ⚠️ *Run PowerShell as Administrator for full functionality.*
+
+## 🎥 How to Run Quick Tools Launcher
+
+Click the video below to watch how to quickly launch **Quick Tools Launcher v1 and v2** using PowerShell:
+
+[![▶️ How to Run Quick Tools Launcher](https://img.youtube.com/vi/-B3Hr1S6lm4/maxresdefault.jpg)](https://www.youtube.com/watch?v=-B3Hr1S6lm4)
+
 ---
 
 ## 🚀 What Is It?
