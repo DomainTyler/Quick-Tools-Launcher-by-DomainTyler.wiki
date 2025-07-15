@@ -4,7 +4,7 @@
 
 Whether you're using the original `.bat` script or the compiled `.exe` version, this tool is designed to simplify your workflow and speed up troubleshooting tasks.
 
-![Preview](https://raw.githubusercontent.com/DomainTyler/Quick-Tools-Launcher-by-DomainTyler/main/preview%20image.png)
+![Preview](https://raw.githubusercontent.com/DomainTyler/Quick-Tools-Launcher-by-DomainTyler/main/assets/preview%20image.png)
 ---
 
 ## 💡 Usage
